@@ -1,0 +1,12 @@
+osv-scanner offline scan: no known vulnerabilities
+database files: osv-scalibr\PyPI\all.zip, osv-scanner\PyPI\all.zip
+
+=== pins, no re-resolution: exit 0
+Starting filesystem walk for root: D:\
+Scanned D:\a\intel-kb-offline\intel-kb-offline\offline\requirements.pins.txt file and found 159 packages
+End status: 0 dirs visited, 1 inodes visited, 1 Extract calls, 2.2227ms elapsed, 2.2227ms wall time
+Loaded PyPI local db from D:\a\intel-kb-offline\intel-kb-offline\offline\security\osv/osv-scalibr/PyPI/all.zip
+
+No issues found
+
+[3 s]
